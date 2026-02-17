@@ -17,6 +17,10 @@ export default class User{
         this.id = id
     }
 
+    public getId(): number{
+        return this.id
+    }
+
     public setName(name: string): void{
         this.name = name
     }
@@ -31,5 +35,17 @@ export default class User{
 
     public setPhoto(photo: string): void{
         this.photo = photo
+    }
+
+    public getName(): string{
+        return this.name
+    }
+
+    public getEmail(): string{
+        return this.email
+    }
+
+    public getPhoto(): string{
+        return this.photo
     }
 }
